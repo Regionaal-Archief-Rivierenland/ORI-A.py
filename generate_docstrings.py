@@ -97,7 +97,7 @@ enumeraties = {
     for e in root.findall(".//xs:enumeration", namespaces=ns)
 }
 for enum in enumeraties:
-    docstring = "Enumeratie met de volgende keuzemogelijkheden:\n\n"
+    docstring = "Enumeratie met mogelijke waarden:\n\n"
     for optie in enum.findall(".//xs:enumeration", namespaces=ns):
         docstring += f"{" "*INDENT}* {optie.attrib['value']}\n"
 

@@ -11,7 +11,7 @@ from xsdata.models.datatype import XmlDate, XmlDateTime, XmlTime
 # TODO: maybe make the case match values? (or give options for both; and/or add a UPPER_CASE variant)
 # TODO: maybe move these to their own submodule? ORI_A.enumerations.BesluitResultaat.verworpen may read better
 class BesluitResultaat(StrEnum):
-    """Enumeratie met de volgende keuzemogelijkheden:
+    """Enumeratie met mogelijke waarden:
 
     * Unaniem aangenomen
     * Aangenomen
@@ -30,7 +30,7 @@ class BesluitResultaat(StrEnum):
 
 
 class Geslachtsaanduiding(StrEnum):
-    """Enumeratie met de volgende keuzemogelijkheden:
+    """Enumeratie met mogelijke waarden:
 
     * Man
     * Vrouw
@@ -45,7 +45,7 @@ class Geslachtsaanduiding(StrEnum):
 
 
 class KeuzeStemming(StrEnum):
-    """Enumeratie met de volgende keuzemogelijkheden:
+    """Enumeratie met mogelijke waarden:
 
     * Voor
     * Tegen
@@ -59,7 +59,7 @@ class KeuzeStemming(StrEnum):
 
 
 class ResultaatMondelingeStemming(StrEnum):
-    """Enumeratie met de volgende keuzemogelijkheden:
+    """Enumeratie met mogelijke waarden:
 
     * Voor
     * Tegen
@@ -72,7 +72,7 @@ class ResultaatMondelingeStemming(StrEnum):
 
 
 class Stemmingstype(StrEnum):
-    """Enumeratie met de volgende keuzemogelijkheden:
+    """Enumeratie met mogelijke waarden:
 
     * Hoofdelijk
     * Regulier
@@ -85,7 +85,7 @@ class Stemmingstype(StrEnum):
 
 
 class FractieStemresultaat(StrEnum):
-    """Enumeratie met de volgende keuzemogelijkheden:
+    """Enumeratie met mogelijke waarden:
 
     * Aangenomen
     * Verworpen
@@ -98,7 +98,7 @@ class FractieStemresultaat(StrEnum):
 
 
 class VergaderingStatus(StrEnum):
-    """Enumeratie met de volgende keuzemogelijkheden:
+    """Enumeratie met mogelijke waarden:
 
     * Gepland
     * Gehouden
