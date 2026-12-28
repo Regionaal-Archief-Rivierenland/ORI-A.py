@@ -1,3 +1,23 @@
+"""Selecteer begrippen uit ORI-A begrippenlijsten. Basically shortcuts om kort &
+snel naar een bepaald begrip te verwijzen.
+
+Example:
+    ```python
+    >>> rol = ORI_A.begrippenlijsten.Deelnemerrollen.portefeuillehouder
+    >>> type(rol)
+    <class 'ORI_A.BegripGegevens'>
+    >>> rol.begripLabel
+    Voorstel
+    # automatisch met correcte verwijzing!
+    >>> rol.verwijzingBegrippenlijst
+    VerwijzingGegevens(
+        verwijzingID='https://ori-a.nl/begrippenlijsten#vergaderstuktypes',
+        verwijzingNaam='ORI-A Vergaderstuktypes'
+    )
+    ```
+"""
+# TODO: improve above docstring
+
 from ORI_A import BegripGegevens as _BegripGegevens
 from ORI_A import VerwijzingGegevens as _VerwijzingGegevens
 
